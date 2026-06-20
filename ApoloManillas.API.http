@@ -1,0 +1,6 @@
+@ApoloManillas.API_HostAddress = http://localhost:5116
+
+GET {{ApoloManillas.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

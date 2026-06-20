@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+*.user
+.env
+appsettings.json
+appsettings.Development.json
